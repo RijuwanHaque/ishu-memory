@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ishu memory lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <small>ISHU / MEMORY</small>
+        <h1>Ishu memory lab</h1>
+        <p>
+          Practice a conversation in Hinglish. Offline replies use simple rules.
+        </p>
+      </header>
+      <section>
+        <div class="row">
+          <label>
+            <input id="remember" type="checkbox" checked />
+            Remember on this device
+          </label>
+          <span id="count"></span>
+        </div>
+        <div class="row">
+          <select id="mode" aria-label="Practice mode">
+            <option value="free">Free chat</option>
+            <option value="campus">Campus introduction</option>
+            <option value="interview">Internship interview</option>
+          </select>
+          <button id="restart" hidden class="alt">Start again</button>
+          <span id="cue" role="status"></span>
+        </div>
+        <div id="log" aria-live="polite"></div>
+        <form>
+          <input
+            style="flex: 1"
+            required
+            maxlength="500"
+            aria-label="Message"
+            placeholder="Type a message"
+          />
+          <button>Send</button>
+        </form>
+        <div class="row">
+          <button id="demo" class="alt">Try a sample chat</button>
+          <button id="undo" class="alt">Undo last turn</button>
+          <button id="reset" class="alt">Clear chat</button>
+        </div>
+        <details>
+          <summary>Inspect the recent message window</summary>
+          <pre
+            style="white-space: pre-wrap; overflow-wrap: anywhere"
+            id="context"
+          ></pre>
+        </details>
+        <p>
+          Turn memory off to erase the saved copy and keep this chat only until
+          refresh. Avoid sensitive details on shared devices.
+        </p>
+      </section>
+      <p id="status" role="status"></p>
+      <footer>Works offline · No account needed</footer>
+    </main>
+    <script src="core.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
